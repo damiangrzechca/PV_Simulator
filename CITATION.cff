@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the article and this software."
+title: "Region-Aware LES Soft-Fault Simulator (DDM)"
+version: 1.0.0
+date-released: "2026-MM-DD"
+doi: 10.5281/zenodo.XXXXXXX
+license: Apache-2.0
+repository-code: "https://github.com/[ORG]/[REPO]"
+authors:
+  - family-names: Ez-Zahiri
+    given-names: Fatima
+    affiliation: "Silesian University of Technology"
+  - family-names: Feng
+    given-names: Yuquan
+    affiliation: "Silesian University of Technology"
+  - family-names: Guo
+    given-names: Jiayi
+    affiliation: "Silesian University of Technology"
+  - family-names: Chruszczyk
+    given-names: Lukasz
+    affiliation: "Silesian University of Technology"
+  - family-names: Grzechca
+    given-names: Damian
+    affiliation: "Silesian University of Technology"
+preferred-citation:
+  type: article
+  title: "Region-Aware Local Electrical Signatures for Multiclass Soft-Fault Identification in Solar Cells"
+  authors:
+    - family-names: Ez-Zahiri
+      given-names: Fatima
+    - family-names: Feng
+      given-names: Yuquan
+    - family-names: Guo
+      given-names: Jiayi
+    - family-names: Chruszczyk
+      given-names: Lukasz
+    - family-names: Grzechca
+      given-names: Damian
+  journal: "Sensors"
+  volume: 26
+  year: 2026
+  doi: "10.3390/sXXXXXXXX"
