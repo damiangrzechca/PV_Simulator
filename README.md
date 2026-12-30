@@ -9,14 +9,11 @@ local electrical signatures (LES29) for directional soft-fault identification.
 
 ## How to cite
 
-If you use this software or any part of it, please cite **both** the article and the original code:
+If you use this software or any part of it, please cite **both** the article and the software:
 
-- Article: Ez-Zahiri, F.; Grzechca, D.; Feng, Y.; Chruszczyk, L. *Region-Aware Local Electrical
+- Article: Ez-Zahiri, F.; Grzechca, D.; Feng, Y.; Chruszczyk, Ł. *Region-Aware Local Electrical
   Signatures for Multiclass Soft-Fault Identification in Solar Cells.* Sensors 2026, 26, [ARTICLE DOI].
-- Software (version 3.0): Ez-Zahiri, F.; Grzechca, D.; Feng, Y.; Chruszczyk, Ł. *Region-Aware LES
-  Soft-Fault Simulator (DDM)*. Zenodo, https://doi.org/10.5281/zenodo.25805782
-  (all versions: https://doi.org/10.5281/zenodo.25747690).
-  Repository: https://github.com/damiangrzechca/PV_Simulator
+- Software (version 3.0): https://doi.org/10.5281/zenodo.25805782 (all versions: https://doi.org/10.5281/zenodo.25747690), https://github.com/damiangrzechca/PV_Simulator
 
 GitHub shows a "Cite this repository" button based on `CITATION.cff`.
 
@@ -91,4 +88,4 @@ by Fatima Ez-Zahiri. The final version, including the functional changes, was pr
 
 ## Contact
 
-[Name, e-mail], Silesian University of Technology, Gliwice, Poland.
+Damian Grzechca, [dgrzechca@polsl.pl](mailto:dgrzechca@polsl.pl), Faculty of Automatic Control, Electronics and Computer Science, Silesian University of Technology, Gliwice, Poland.

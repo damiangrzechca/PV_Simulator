@@ -1,13 +1,19 @@
 Region-Aware LES Soft-Fault Simulator (DDM)
-Copyright 2026 F. Ez-Zahiri, D. Grzechca, Y. Feng, L. Chruszczyk,
+Copyright 2026 F. Ez-Zahiri, D. Grzechca, Y. Feng, Ł. Chruszczyk,
+Faculty of Automatic Control, Electronics and Computer Science,
 Silesian University of Technology, Gliwice, Poland.
+Contact: dgrzechca@polsl.pl
 
 This product includes software developed for the study:
-Ez-Zahiri, F.; Grzechca D.; Feng, Y.; Chruszczyk, L.
+Ez-Zahiri, F.; Grzechca, D.; Feng, Y.; Chruszczyk, Ł.
 "Region-Aware Local Electrical Signatures for Multiclass Soft-Fault Identification in Solar Cells."
 Sensors 2026, 26, [ARTICLE DOI].
 
-Original code (version 1.0.0): [ZENODO DOI] - [REPOSITORY URL]
+Software (version 3.0): https://doi.org/10.5281/zenodo.25805782 (all versions: https://doi.org/10.5281/zenodo.25747690), https://github.com/damiangrzechca/PV_Simulator
 
-If you use this software, please cite the article and the original code above.
+If you use this software, please cite the article and the software above.
 Derivative works must retain this NOTICE file and keep a reference to the article and to the original code.
+
+History: the original version was created by Yuquan Feng as a student project ("Fault Classification in Perovskite
+Solar Cells Using AI Methods in MATLAB") under the supervision of Damian Grzechca; subsequent corrections were
+introduced by Fatima Ez-Zahiri; the final version, including the functional changes, was prepared by Damian Grzechca.

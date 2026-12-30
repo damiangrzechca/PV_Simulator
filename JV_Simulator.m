@@ -1,9 +1,9 @@
 % PV J-V Simulator v3.0
 % Region-Aware LES Soft-Fault Simulator (DDM): generates healthy and soft-fault J-V curves
 % and conventional J-V metrics (GUI). Accompanies the article:
-%   Ez-Zahiri, F.; Grzechca, D.; Feng, Y.; Chruszczyk, L. "Region-Aware Local Electrical
+%   Ez-Zahiri, F.; Grzechca, D.; Feng, Y.; Chruszczyk, Ł. "Region-Aware Local Electrical
 %   Signatures for Multiclass Soft-Fault Identification in Solar Cells." Sensors 2026, 26, [ARTICLE DOI].
-% Original code (v1.0.0): Zenodo DOI 10.5281/zenodo.25747691 (https://doi.org/10.5281/zenodo.25747691)
+% Software v3.0: Zenodo DOI 10.5281/zenodo.25805782 (all versions: 10.5281/zenodo.25747690)
 %   Repository: https://github.com/damiangrzechca/PV_Simulator
 %
 % History: the original version was created by Yuquan Feng as a student project ("Fault Classification
@@ -11,8 +11,9 @@
 %   subsequent corrections were introduced by Fatima Ez-Zahiri; the final version, including the
 %   functional changes, was prepared by Damian Grzechca.
 %
-% Copyright 2026 F. Ez-Zahiri, D. Grzechca, Y. Feng, L. Chruszczyk,
-% Silesian University of Technology.
+% Copyright 2026 F. Ez-Zahiri, D. Grzechca, Y. Feng, Ł. Chruszczyk,
+% Faculty of Automatic Control, Electronics and Computer Science,
+% Silesian University of Technology. Contact: dgrzechca@polsl.pl
 % Licensed under the Apache License, Version 2.0 (see LICENSE and NOTICE).
 % If you modify this file, keep this header and add: % Modified by <name>, <date>: <what changed>
 %
