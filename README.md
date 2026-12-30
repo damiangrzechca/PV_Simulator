@@ -13,7 +13,10 @@ If you use this software or any part of it, please cite **both** the article and
 
 - Article: Ez-Zahiri, F.; Grzechca, D.; Feng, Y.; Chruszczyk, L. *Region-Aware Local Electrical
   Signatures for Multiclass Soft-Fault Identification in Solar Cells.* Sensors 2026, 26, [ARTICLE DOI].
-- Original code (version 1.0.0): [ZENODO DOI], [REPOSITORY URL]
+- Software (version 3.0): Ez-Zahiri, F.; Grzechca, D.; Feng, Y.; Chruszczyk, Ł. *Region-Aware LES
+  Soft-Fault Simulator (DDM)*. Zenodo, https://doi.org/10.5281/zenodo.25805782
+  (all versions: https://doi.org/10.5281/zenodo.25747690).
+  Repository: https://github.com/damiangrzechca/PV_Simulator
 
 GitHub shows a "Cite this repository" button based on `CITATION.cff`.
 
